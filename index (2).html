@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>ARYA STUDIO | سفارش طراحی پوستر</title>
+<style>
+:root{--bg:#0d0d0f;--panel:#18181b;--gold:#d9ad59;--gold2:#f5dda6;--text:#f8f5ed;--muted:#b9b5aa;--line:#3b3325}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.85}button,input,textarea,select{font:inherit}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#101012ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:14px}.brand{font-size:20px;font-weight:900;color:var(--gold2);line-height:1.2}.brand small{display:block;font-size:9px;letter-spacing:3px;color:#aaa;margin-top:5px}.navlinks{display:flex;gap:20px;color:#ddd;font-size:13px}.btn,.cartbtn{border:0;border-radius:8px;padding:10px 17px;font-weight:bold;cursor:pointer}.btn{background:linear-gradient(135deg,var(--gold2),#b17a26);color:#18120a}.btn.secondary{background:#26221b;color:var(--gold2);border:1px solid #80602c}.cartbtn{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.hero{padding:65px 0;background:radial-gradient(ellipse at 15% 25%,#4a3519 0,transparent 36%),linear-gradient(130deg,#101010,#1c160d 65%,#090909);border-bottom:1px solid var(--line)}.heroGrid{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px}.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.4;margin:10px 0}.hero h1 span{color:var(--gold2)}.hero p{color:#c9c4b9;max-width:620px}.heroArt{min-height:255px;border:1px solid #9a7535;border-radius:22px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(145deg,#241a0c,#090909);box-shadow:0 18px 55px #0008}.heroArt:before,.heroArt:after{content:"";position:absolute;border:1px solid #c99b48;border-radius:50%;width:240px;height:240px;opacity:.35}.heroArt:after{width:185px;height:185px}.as{font-size:95px;font-weight:900;color:var(--gold2);z-index:1;text-shadow:0 5px 25px #c38a2b}.heroArt b{position:absolute;bottom:22px;letter-spacing:5px;font-size:12px}
+section{padding:45px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:20px}.heading h2{margin:0;font-size:25px}.heading p{margin:3px 0 0;color:var(--muted);font-size:13px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.filter{background:#171719;color:#ddd;border:1px solid #51432a;border-radius:30px;padding:7px 13px;cursor:pointer}.filter.active{background:var(--gold);color:#17120a}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--panel);border:1px solid #34302a;border-radius:14px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#a47b37}.poster{height:235px;padding:19px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;position:relative;overflow:hidden}.poster:before{content:"";position:absolute;inset:11px;border:1px solid #ffffff70}.poster>*{position:relative}.poster .tag{font-size:10px;letter-spacing:2px}.poster strong{font-size:29px;line-height:1.4;text-shadow:0 3px 10px #0009}.poster small{font-size:12px}.p1{background:radial-gradient(circle at 80% 20%,#ffcc66,#a32b25 45%,#35100f)}.p2{background:linear-gradient(140deg,#151515,#473016 55%,#d5a54a)}.p3{background:radial-gradient(circle at 30% 30%,#ffca73,#d45a20 48%,#4a1711)}.p4{background:linear-gradient(135deg,#172c43,#397d9a 55%,#e5b84f)}.p5{background:linear-gradient(135deg,#33152f,#a73570 60%,#f2b3c9)}.p6{background:linear-gradient(135deg,#12352c,#27805b 55%,#c6a95c)}
+.info{padding:14px}.info h3{margin:0 0 3px;font-size:16px}.info p{margin:0;color:var(--muted);font-size:12px}.priceRow{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}.price{color:var(--gold2);font-weight:bold;font-size:13px}.add{background:#292319;border:1px solid #8d6a31;color:var(--gold2);border-radius:7px;padding:7px 11px;cursor:pointer}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.step{background:var(--panel);border:1px solid #34302a;border-radius:12px;padding:17px}.step b{font-size:22px;color:var(--gold2)}.step h3{margin:4px 0}.step p{margin:0;color:var(--muted);font-size:13px}
+.notice{background:#211b10;border:1px solid #6d5225;padding:13px 15px;border-radius:10px;color:#e9d7ad;font-size:12px;margin-top:18px}
+.faq{border-bottom:1px solid #333;padding:12px 0}.faq summary{cursor:pointer;color:var(--gold2)}.faq p{color:var(--muted);font-size:13px;margin:8px 0}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#aaa;font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.modal{display:none;position:fixed;inset:0;background:#000c;z-index:10;align-items:center;justify-content:center;padding:15px}.modal.show{display:flex}.dialog{width:min(540px,100%);max-height:90vh;overflow:auto;background:#191919;border:1px solid #80602c;border-radius:14px;padding:20px}.dialog h2{margin:0 0 10px}.close{float:left;background:none;color:#ddd;border:0;font-size:24px;cursor:pointer}.field{margin:10px 0}.field label{display:block;font-size:13px;color:#ddd}.field input,.field textarea,.field select{width:100%;background:#0d0d0d;border:1px solid #484039;color:white;border-radius:7px;padding:10px;margin-top:5px}.field textarea{min-height:75px}.cartlist{background:#101010;border:1px solid #333;border-radius:8px;padding:10px;margin:12px 0;white-space:pre-wrap;color:var(--gold2);font-size:13px}.muted{font-size:11px;color:#aaa}
+@media(max-width:760px){.heroGrid{grid-template-columns:1fr}.hero{padding:42px 0}.heroArt{min-height:205px}.navlinks{display:none}.grid{grid-template-columns:repeat(2,1fr)}.poster{height:195px}.poster strong{font-size:23px}}
+@media(max-width:460px){.grid{gap:9px}.poster{height:170px;padding:14px}.poster strong{font-size:19px}.info{padding:10px}.info h3{font-size:14px}.priceRow{align-items:flex-start;flex-direction:column}.heading{display:block}.heading p{margin-top:4px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">ARYA STUDIO<small>POSTER • DESIGN • CREATIVE</small></a>
+<nav class="navlinks"><a href="#gallery">پوسترها</a><a href="#order">نحوه سفارش</a><a href="#faq">پرسش‌ها</a></nav>
+<button class="cartbtn" onclick="openModal()">سبد سفارش (<span id="count">0</span>)</button>
+</div></header>
+<main>
+<div class="hero"><div class="wrap heroGrid">
+<div><div class="eyebrow">طراحی تبلیغاتی برای کسب‌وکارها</div><h1>تبلیغت را <span>حرفه‌ای</span> نمایش بده.</h1><p>پوستر و بنر تبلیغاتی برای فروشگاه‌ها، کافه‌ها، رستوران‌ها و کسب‌وکارهای اینترنتی. یک طرح انتخاب کن یا درخواست طراحی اختصاصی بده.</p><a class="btn" href="#gallery">مشاهده طرح‌ها</a> <button class="btn secondary" onclick="customOrder()">سفارش اختصاصی</button></div>
+<div class="heroArt"><div class="as">AS</div><b>ARYA STUDIO</b></div>
+</div></div>
+<section id="gallery"><div class="wrap"><div class="heading"><div><h2>گالری پوسترها</h2><p>طرح‌های نمایشی؛ متن و رنگ نهایی با سفارش‌دهنده هماهنگ می‌شود.</p></div></div>
+<div class="filters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="food">غذا و کافه</button><button class="filter" data-filter="shop">فروشگاهی</button><button class="filter" data-filter="beauty">زیبایی</button></div>
+<div class="grid">
+<article class="card" data-cat="food"><div class="poster p1"><span class="tag">TASTE THE MOMENT</span><strong>طعم تازه<br>هر روز</strong><small>منوی ویژه کافه</small></div><div class="info"><h3>پوستر کافه</h3><p>مناسب کافه و نوشیدنی</p><div class="priceRow"><span class="price">از ۱۲۰ هزار تومان</span><button class="add" onclick="add('پوستر کافه')">افزودن</button></div></div></article>
+<article class="card" data-cat="shop"><div class="poster p2"><span class="tag">NEW COLLECTION</span><strong>فصل تازه<br>استایل تازه</strong><small>کالکشن جدید پوشاک</small></div><div class="info"><h3>پوستر پوشاک</h3><p>مناسب بوتیک و فروشگاه لباس</p><div class="priceRow"><span class="price">از ۱۲۰ هزار تومان</span><button class="add" onclick="add('پوستر پوشاک')">افزودن</button></div></div></article>
+<article class="card" data-cat="food"><div class="poster p3"><span class="tag">FRESH • HOT • DELICIOUS</span><strong>یک گاز<br>پر از لذت</strong><small>پیشنهاد ویژه امروز</small></div><div class="info"><h3>پوستر فست‌فود</h3><p>مناسب برگر و غذای بیرون‌بر</p><div class="priceRow"><span class="price">از ۱۲۰ هزار تومان</span><button class="add" onclick="add('پوستر فست‌فود')">افزودن</button></div></div></article>
+<article class="card" data-cat="shop"><div class="poster p4"><span class="tag">STEP INTO STYLE</span><strong>قدم بعدی<br>با استایل تو</strong><small>مدل‌های جدید کفش</small></div><div class="info"><h3>پوستر کفش</h3><p>مناسب کفش‌فروشی</p><div class="priceRow"><span class="price">از ۱۲۰ هزار تومان</span><button class="add" onclick="add('پوستر کفش')">افزودن</button></div></div></article>
+<article class="card" data-cat="beauty"><div class="poster p5"><span class="tag">YOUR BEAUTY, YOUR STYLE</span><strong>زیبایی<br>در جزئیات است</strong><small>معرفی خدمات زیبایی</small></div><div class="info"><h3>پوستر زیبایی</h3><p>مناسب سالن و محصولات آرایشی</p><div class="priceRow"><span class="price">از ۱۲۰ هزار تومان</span><button class="add" onclick="add('پوستر زیبایی')">افزودن</button></div></div></article>
+<article class="card" data-cat="shop"><div class="poster p6"><span class="tag">GROW YOUR BUSINESS</span><strong>فروش بیشتر<br>با معرفی بهتر</strong><small>ویژه کسب‌وکارهای کوچک</small></div><div class="info"><h3>پوستر تبلیغاتی عمومی</h3><p>مناسب انواع کسب‌وکار</p><div class="priceRow"><span class="price">از ۱۲۰ هزار تومان</span><button class="add" onclick="add('پوستر تبلیغاتی عمومی')">افزودن</button></div></div></article>
+</div><div class="notice">قیمت‌ها نمونه و شروع قیمت هستند؛ مبلغ نهایی، زمان تحویل و تعداد اصلاحات قبل از شروع کار تأیید می‌شوند. پرداخت آنلاین هنوز متصل نشده است.</div>
+</div></section>
+<section id="order"><div class="wrap"><div class="heading"><div><h2>مراحل سفارش</h2><p>از انتخاب طرح تا تأیید نهایی.</p></div></div><div class="steps"><div class="step"><b>۰۱</b><h3>انتخاب طرح</h3><p>پوستر مناسب کسب‌وکارت را انتخاب کن.</p></div><div class="step"><b>۰۲</b><h3>ثبت جزئیات</h3><p>نام برند، متن، رنگ و اندازه را بنویس.</p></div><div class="step"><b>۰۳</b><h3>تأیید و تحویل</h3><p>هزینه و زمان تحویل را تأیید می‌کنیم و بعد طراحی انجام می‌شود.</p></div></div></div></section>
+<section id="faq"><div class="wrap"><div class="heading"><div><h2>پرسش‌های رایج</h2><p>چند نکته پیش از ثبت درخواست.</p></div></div>
+<details class="faq"><summary>آیا قیمت نهایی همین قیمت نمایش‌داده‌شده است؟</summary><p>خیر. قیمت درج‌شده قیمت شروع نمونه است. قیمت نهایی با توجه به جزئیات سفارش پیش از شروع کار اعلام می‌شود.</p></details>
+<details class="faq"><summary>چطور سفارش را ارسال کنم؟</summary><p>طرح را به سبد اضافه کن، مشخصات را وارد کن و متن درخواست را کپی کن. سپس آن را از راه ارتباطی مورد توافق با فروشگاه ارسال کن.</p></details>
+<details class="faq"><summary>آیا پرداخت آنلاین فعال است؟</summary><p>در این نسخه پرداخت آنلاین فعال نیست. پرداخت فقط پس از تأیید سفارش و از مسیر امنی که خانواده مدیریت می‌کند انجام می‌شود.</p></details>
+<div class="notice">این وب‌سایت فعلاً یک ویترین و فرم آماده‌سازی درخواست است. اطلاعات سفارش روی سرور ذخیره نمی‌شود و با زدن دکمه کپی، متن درخواست در دستگاه شما کپی می‌شود.</div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© ARYA STUDIO — طراحی خلاق برای کسب‌وکارها</span><span>برای سفارش، از فرم درخواست استفاده کنید.</span></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog">
+<button class="close" onclick="closeModal()" aria-label="بستن">×</button><h2 id="modalTitle">ثبت درخواست سفارش</h2>
+<div class="cartlist" id="cartList">سبد سفارش خالی است.</div>
+<div class="field"><label for="customer">نام شما یا نام فروشگاه</label><input id="customer" placeholder="مثلاً فروشگاه آریا"></div>
+<div class="field"><label for="kind">نوع سفارش</label><select id="kind"><option>پوستر آماده با تغییر متن</option><option>طراحی اختصاصی از صفر</option><option>بنر و استوری شبکه اجتماعی</option></select></div>
+<div class="field"><label for="size">اندازه موردنظر</label><select id="size"><option>پست مربعی شبکه اجتماعی</option><option>استوری عمودی</option><option>پوستر چاپی A4</option><option>بنر افقی</option><option>نیاز به راهنمایی دارم</option></select></div>
+<div class="field"><label for="brief">توضیحات و متن موردنظر</label><textarea id="brief" placeholder="متن پوستر، رنگ دلخواه، محصولات و اطلاعات لازم..."></textarea></div>
+<button class="btn" style="width:100%" onclick="copyRequest()">کپی درخواست سفارش</button>
+<p class="muted">پس از کپی، متن را برای مدیر فروشگاه ارسال کنید. لطفاً اطلاعات بانکی یا رمزهای خود را در این فرم وارد نکنید.</p>
+</div></div>
+<script>
+let cart=[];
+function add(n){cart.push(n);document.getElementById('count').textContent=cart.length;refresh();document.getElementById('modal').classList.add('show')}
+function refresh(){document.getElementById('cartList').textContent=cart.length?cart.map((x,i)=>(i+1)+'. '+x).join('\\n'):'سبد سفارش خالی است.'}
+function openModal(){refresh();document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function customOrder(){cart=[];document.getElementById('count').textContent='0';document.getElementById('kind').value='طراحی اختصاصی از صفر';openModal()}
+function copyRequest(){
+ const t='درخواست سفارش از ARYA STUDIO\\nطرح‌ها: '+(cart.join('، ')||'طراحی اختصاصی')+'\\nنام: '+document.getElementById('customer').value+'\\nنوع سفارش: '+document.getElementById('kind').value+'\\nاندازه: '+document.getElementById('size').value+'\\nتوضیحات: '+document.getElementById('brief').value+'\\nلطفاً قیمت نهایی و زمان تحویل را اعلام کنید.';
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>alert('متن درخواست کپی شد. آن را برای مدیر فروشگاه ارسال کنید.')).catch(()=>fallback(t))}else fallback(t)
+}
+function fallback(t){let x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();alert('متن درخواست کپی شد.')}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.card').forEach(c=>c.style.display=b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter?'':'none')}));
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+</script>
+</body></html>
